@@ -47,7 +47,7 @@
     "semver":               "7.3.8",
     "word-wrap":            "1.2.3",
     "terser":               "5.12.1",
-    "minimatch":            "3.0.4",
+    "minimatch":            "10.2.5",
     "glob-parent":          "5.1.1",
     "ansi-regex":           "5.0.0",
     "http-cache-semantics": "4.1.0",
