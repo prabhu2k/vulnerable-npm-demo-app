@@ -32,7 +32,7 @@ jobs:
 
       - name: Upload test results
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: test-results
           path: reports/
@@ -65,7 +65,7 @@ jobs:
 
       - name: Upload vulnerable audit report
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: npm-audit-vulnerable
           path: reports/npm-audit-vulnerable.json
@@ -99,7 +99,7 @@ jobs:
 
       - name: Upload Snyk report
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: snyk-report
           path: reports/snyk-report.json
@@ -141,7 +141,7 @@ jobs:
 
       - name: Upload fixed audit report
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: npm-audit-fixed
           path: reports/npm-audit-fixed.json
