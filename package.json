@@ -51,7 +51,7 @@
     "glob-parent":          "5.1.1",
     "ansi-regex":           "5.0.0",
     "http-cache-semantics": "4.1.0",
-    "decode-uri-component": "0.2.0",
+    "decode-uri-component": "0.4.1",
     "json-schema":          "0.2.3"
   }
 }
