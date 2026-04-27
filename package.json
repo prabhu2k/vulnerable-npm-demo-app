@@ -31,7 +31,7 @@
     "follow-redirects":     "1.14.9",
     "qs":                   "6.10.2",
     "body-parser":          "1.19.2",
-    "cors":                 "2.8.5",
+    "cors":                 "2.8.6",
     "helmet":               "5.0.2",
     "dotenv":               "16.0.3",
     "uuid":                 "9.0.0",
