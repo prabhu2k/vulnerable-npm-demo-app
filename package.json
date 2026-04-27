@@ -28,7 +28,7 @@
     "marked":               "4.0.9",
     "node-fetch":           "2.6.5",
     "tough-cookie":         "4.1.2",
-    "follow-redirects":     "1.14.9",
+    "follow-redirects":     "1.16.0",
     "qs":                   "6.10.2",
     "body-parser":          "1.19.2",
     "cors":                 "2.8.5",
