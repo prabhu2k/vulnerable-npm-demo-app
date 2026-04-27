@@ -44,7 +44,7 @@
     "nodemon":              "3.0.1",
     "eslint":               "8.57.0",
     "minimist":             "1.2.5",
-    "semver":               "7.3.8",
+    "semver":               "7.7.4",
     "word-wrap":            "1.2.3",
     "terser":               "5.12.1",
     "minimatch":            "3.0.4",
